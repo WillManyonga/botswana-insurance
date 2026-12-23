@@ -1,0 +1,5 @@
+order,title_pattern,source_kind,table_key,kind,layout,measure,line,unit_multiplier,notes,company
+1,FINANCIAL PERFORMANCE OF LIFE INSURERS,statistical_bulletin,bw_life,flow,market_lines_by_year,,total,1000000,Life insurers' income statement: line items down; years across (BWP million),
+2,FINANCIAL PERFORMANCE OF GENERAL INSURERS,statistical_bulletin,bw_general,flow,market_lines_by_year,,nl_total,1000000,General insurers' income statement (BWP million),
+3,FINANCIAL PERFORMANCE OF REINSURERS,statistical_bulletin,bw_reins,flow,market_lines_by_year,,re_total,1000000,Reinsurers' income statement (BWP million),
+9,.*,*,skip,skip,,,,,Everything else in the NBFI bulletin (pensions; capital markets; lending; balance sheets),

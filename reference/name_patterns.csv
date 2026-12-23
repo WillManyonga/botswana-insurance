@@ -1,0 +1,11 @@
+order,pattern,company_id,valid_from,valid_to,notes
+10,^BOTSWANA LIFE|^BLIL$,botswana_life,,,
+20,^METROPOLITAN|^METROPOLITAN LIFE,metropolitan_bw,,,
+30,^HOLLARD LIFE,hollard_life_bw,,,
+40,^LIBERTY( LIFE)?,liberty_life_bw,,,
+50,^ABSA LIFE|^BARCLAYS LIFE,absa_life_bw,,,
+60,^BONA( LIFE)?,bona_life,,,
+70,^WESTERN LIFE|^HESTERNINGS,western_life_bw,,,
+80,^PREFERRED LIFE,preferred_life_bw,,,
+90,^AFRITEC,afritec_life,,,
+100,^AXION,axion_life,,,

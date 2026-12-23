@@ -1,0 +1,36 @@
+{
+  "name": "Botswana",
+  "iso3": "BWA",
+  "regulator": "Non-Bank Financial Institutions Regulatory Authority (NBFIRA)",
+  "regulator_url": "https://www.nbfira.org.bw",
+  "currency": "BWP",
+  "unit_multiplier": 1000,
+  "decimal_comma": false,
+  "strict": false,
+  "highlight_company": "botswana_life",
+  "annual_source_preference": [
+    "annual",
+    "ytd"
+  ],
+  "notes": [
+    "NBFIRA publishes each segment as one industry total (BWP million in the bulletin, multiplied out here); it does not publish figures by insurer or by class of business.",
+    "Life claims are NBFIRA's net incurred claims for all life business, so the life claims ratio includes savings and annuity benefits; it is not a risk-only loss ratio.",
+    "From 2023 insurers report under IFRS 17: the bulletin prints insurance revenue, insurance service expenses and the insurance service result, and no longer prints life gross premium, premium ceded or claims. General insurers' gross premium is still printed.",
+    "Later bulletins revise earlier years; the latest edition (2026, covering 2013-2025) is used for every year."
+  ],
+  "discover": [
+    {
+      "listing_urls": [
+        "https://www.nbfira.org.bw/statistical-bulletin-reports/"
+      ],
+      "href_pattern": "wp-content/uploads/.+\\.xlsx",
+      "must_match": "bulletin",
+      "kind": "statistical_bulletin",
+      "resolver": "direct",
+      "year_from": 2023
+    }
+  ],
+  "coverage": [
+    "Life insurers, general insurers and reinsurers: income statement 2013-2025 from NBFIRA Statistical Bulletin 2026, tables 3.11, 3.21 and 3.31."
+  ]
+}
