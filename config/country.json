@@ -27,7 +27,7 @@
       "must_match": "bulletin",
       "kind": "statistical_bulletin",
       "resolver": "direct",
-      "year_from": 2023
+      "year_from": 2027
     }
   ],
   "coverage": [
