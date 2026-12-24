@@ -1,0 +1,9 @@
+iso3,segment,pattern,entity
+BWA,life,^(westlife|western life),Westlife
+BWA,,^(western insurance|westsure),Westsure
+BWA,life,^(liberty ),Liberty Life Botswana
+BWA,reinsurers,^fmre,FMRE
+BWA,life,^hollard life,Hollard Life
+BWA,life,^botswana life,Botswana Life
+BWA,brokers,mothotota,Mothotota Investments
+BWA,brokers,alexander forbes fin,Alexander Forbes Financial Services
