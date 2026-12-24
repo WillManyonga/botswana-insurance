@@ -4,7 +4,7 @@ Botswana's insurance industry by segment: **life insurers, general (short-term) 
 
 This is the Botswana instance of the pan-African insurance dataset. It uses the shared `lifedata` pipeline from the per-country life repositories, extended to non-life and reinsurance, so its outputs share one schema with the Tanzania and Angola repositories and can be stacked with them.
 
-**Country profile:** [COUNTRY_PROFILE.md](COUNTRY_PROFILE.md) has the main indicators, premium by class and every insurer's premium for the latest two years, in local currency and US dollars. The explorer's Country profile page shows the same for every year, and `data/processed/country_profile.csv` holds the table. Rebuild with `python tools/country_profile.py`.
+**Country profile:** [COUNTRY_PROFILE.md](COUNTRY_PROFILE.md) has the main indicators, premium by class and every insurer's premium for the latest two years, in local currency and US dollars. The [explorer](https://claude.ai/artifact/H4sKoGhDrLMRw6oRN8cpL5)'s Country profile page shows the same for every year, and `data/processed/country_profile.csv` holds the table. Rebuild with `python tools/country_profile.py`.
 
 ## What NBFIRA publishes
 

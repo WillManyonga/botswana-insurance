@@ -1,6 +1,6 @@
 # Botswana: insurance market profile, 2025
 
-Built from Non-Bank Financial Institutions Regulatory Authority (NBFIRA)'s published statistics. Every other year, with the same tables, is on the explorer's **Country profile** page: 
+Built from Non-Bank Financial Institutions Regulatory Authority (NBFIRA)'s published statistics. Every other year, with the same tables, is on the explorer's **Country profile** page: https://claude.ai/artifact/H4sKoGhDrLMRw6oRN8cpL5
 
 ## Main indicators
 
